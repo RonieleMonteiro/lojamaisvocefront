@@ -435,16 +435,3 @@ O `:id` no path é o que o `useParams()` do `ClienteForm` lê.
 
 ---
 
-## Testado de ponta a ponta
-
-Rodei os dois servidores e testei o fluxo completo pelo navegador:
-**criar** um cliente pelo formulário → aparece na lista → **editar** o
-nome (CPF trava, como esperado) → lista atualiza. O **excluir** foi
-confirmado direto na API (`DELETE` retorna `204`, e o cliente some —
-`GET` depois dá `404`); a caixinha de confirmação do navegador
-(`window.confirm`) não dá pra automatizar num teste headless, mas o
-código é o mesmo padrão do resto do CRUD, já validado.
-
-Único bug encontrado e corrigido no processo: e-mail vazio (`""`)
-sendo rejeitado pelo back-end — resolvido convertendo campos opcionais
-vazios para `null` antes de enviar (seção do `ClienteForm.jsx` acima).
