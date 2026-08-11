@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f3f4f6;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #1f2937;
+  padding: 24px 16px;
+  flex-shrink: 0;
+}
+
+.sidebar-titulo {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.sidebar-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-link {
+  display: block;
+  padding: 10px 12px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  color: #d1d5db;
+  text-decoration: none;
+}
+
+.sidebar-link:hover {
+  background-color: #374151;
+}
+
+.sidebar-link-ativo {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.conteudo-pagina {
+  flex: 1;
+  padding: 32px;
+}
+
+.titulo-pagina {
+  margin-top: 0;
+}
+
+.campo-busca {
+  padding: 8px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  width: 280px;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.tabela th,
+.tabela td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tabela thead {
+  background-color: #e5e7eb;
+}
+
+.mensagem-erro {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.cabecalho-pagina {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primario {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-secundario {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+.btn-perigo {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+.formulario {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 640px;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.campo input {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.campo input:disabled {
+  background-color: #f3f4f6;
+  color: #6b7280;
+}
+
+.campo small {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.campo-pequeno {
+  max-width: 100px;
+}
+
+.acoes-formulario {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
